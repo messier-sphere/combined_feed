@@ -1,20 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Combined Feed</title><link>combined.xml</link><description>Merged RSS feed generated via GitHub Actions + GitHub Pages</description><atom:link href="combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Wed, 09 Dec 2026 01:35:23 +0000</lastBuildDate><item><title>Miami is Now Pricier Than NYC &amp; The Massive Train That’s Making Adults Cry</title><description>#894: Miami is now more expensive than New York City. Novo Nordisk and Eli Lilly are battling it out over weight-loss ads. A new flip phone is coming and it’s designed to minimize distractions by eliminating touchscreens and social media. The Big Boy train, the largest operating steam locomotive, is making its way across America to celebrate America 250. Finally, Substack is using AI to detect AI on its platform.
-
-Got difficult questions? Head to https://www.claude.ai/mbd to answer them.&amp;nbsp;
-
-Get tickets for our trivia tournament!
-
-https://caveat.nyc/events/the-morning-brew-trivia-tournament-2026-07-30&amp;nbsp;
-
-Grab tickets to our Performance Revue show! https://www.morningbrew.com/events/brew-performance-revue-2026?utm_campaign=performance_revue_2026&amp;amp;utm_source=mbd
-
-Subscribe to Morning Brew Daily for more of the news you need to start your day. Share the show with a friend, and leave us a review on your favorite podcast app.
-
-Listen to Morning Brew Daily Here:⁠ ⁠⁠https://www.swap.fm/l/mbd-note⁠⁠⁠ 
-
-
-Learn more about your ad choices. Visit megaphone.fm/adchoices</description><guid isPermaLink="false">867b81fa43e79450ede4791aff8081f884faab20</guid><category>https://feeds.megaphone.fm/MOBI8777994188</category><pubDate>Wed, 22 Jul 2026 11:11:00 +0000</pubDate></item><item><title>OpenAI’s Rogue Model Hacks Another Company &amp; The US is Losing its Lead in Farming</title><description>#895: OpenAI admits an AI agent escaped a testing environment and hacked into another company. Alphabet reports it plans to raise spending on capex to speed its AI building. Tesla falls short on its profit expectations as costs rise. Neal shares his favorite numbers on the fall of US farming, therapists could be a reason for estranged family relationships, and the heatwave sweeping across Japan. Finally, the Trump administration signs a nuclear deal with Saudi Arabia.&amp;nbsp;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Combined Feed</title><link>combined.xml</link><description>Merged RSS feed generated via GitHub Actions + GitHub Pages</description><atom:link href="combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Wed, 09 Dec 2026 14:04:09 +0000</lastBuildDate><item><title>OpenAI’s Rogue Model Hacks Another Company &amp; The US is Losing its Lead in Farming</title><description>#895: OpenAI admits an AI agent escaped a testing environment and hacked into another company. Alphabet reports it plans to raise spending on capex to speed its AI building. Tesla falls short on its profit expectations as costs rise. Neal shares his favorite numbers on the fall of US farming, therapists could be a reason for estranged family relationships, and the heatwave sweeping across Japan. Finally, the Trump administration signs a nuclear deal with Saudi Arabia.&amp;nbsp;
 
 Got difficult questions? Head to https://www.claude.ai/mbd to answer them.&amp;nbsp;
 
@@ -1363,4 +1348,19 @@ Subscribe to Morning Brew Daily for more of the news you need to start your day.
 Listen to Morning Brew Daily Here:⁠ ⁠⁠https://www.swap.fm/l/mbd-note⁠⁠⁠&amp;nbsp;
 
 
-Learn more about your ad choices. Visit megaphone.fm/adchoices</description><guid isPermaLink="false">4607af0496c01f2d4242aec1bd97408c45529a87</guid><category>https://feeds.megaphone.fm/MOBI8777994188</category><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item></channel></rss>
+Learn more about your ad choices. Visit megaphone.fm/adchoices</description><guid isPermaLink="false">4607af0496c01f2d4242aec1bd97408c45529a87</guid><category>https://feeds.megaphone.fm/MOBI8777994188</category><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOJ Indicts Chinese CEO of Smuggling Nvidia Chips &amp; Is This Tea the Next Matcha?</title><description>#994: The US accuses a Chinese CEO for working with Megaspeed to divert Nvidia chips to China. It’s been one year since Australia banned teens off social media and early research shows little impact so far. Congress remains divided as a government shutdown looms. McCormick’s is betting Hojicha is going to be the flavor of the year for 2027. Finally, comic book legend Frank Miller dies at 69
+
+Tickets to our Holiday Spectacular are available NOW! https://www.morningbrew.com/events/mbd-holiday-spectacular-2026&amp;nbsp;
+
+Learn more at https://www.altrarunning.com/morningbrew&amp;nbsp;&amp;nbsp;
+
+Find us on IG @mbdailyshow or morningbrewdaily@morningbrew.com&amp;nbsp;
+
+Subscribe to Morning Brew’s free daily newsletter for news, games, recommendations and more: https://morningbrewdaily.com/subscribe_mbd&amp;nbsp;
+
+Subscribe to Morning Brew Daily for more of the news you need to start your day. Share the show with a friend, and leave us a review on your favorite podcast app.
+
+Listen to Morning Brew Daily Here:⁠ ⁠⁠https://www.swap.fm/l/mbd-note⁠⁠⁠ 
+
+
+Learn more about your ad choices. Visit megaphone.fm/adchoices</description><guid isPermaLink="false">a652d1fca73e011f7d4ca1c8caa3a80c8fc92a73</guid><category>https://feeds.megaphone.fm/MOBI8777994188</category><pubDate>Wed, 09 Dec 2026 12:08:00 +0000</pubDate></item></channel></rss>
